@@ -1,0 +1,35 @@
+
+============================================================
+LOAD TEST REPORT
+============================================================
+Test Date: 2026-04-15 12:21:31
+Target URL: http://gcbvoting.npontu.com/
+Total Requests: 7000
+
+PERFORMANCE METRICS
+------------------------------------------------------------
+Total Test Duration: 30.95 seconds
+Requests per Second: 226.19
+Successful Requests: 2164 (30.9%)
+Failed Requests: 4836 (69.1%)
+
+RESPONSE TIME STATISTICS
+------------------------------------------------------------
+Minimum Response Time: 0.980 seconds
+Maximum Response Time: 30.712 seconds
+Average Response Time: 16.807 seconds
+Median Response Time: 17.912 seconds
+Std Deviation: 7.947 seconds
+50th Percentile (P50): 17.912 seconds
+90th Percentile (P90): 27.396 seconds
+95th Percentile (P95): 28.651 seconds
+99th Percentile (P99): 30.158 seconds
+
+STATUS CODE DISTRIBUTION
+------------------------------------------------------------
+200: 2164 (30.9%)
+Timeout: 4836 (69.1%)
+
+ERRORS: 4836 total errors occurred
+
+============================================================

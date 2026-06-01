@@ -1,0 +1,78 @@
+
+============================================================
+LOAD TEST REPORT - NATIONAL SCALE ANALYSIS
+============================================================
+Test Date: 2026-04-15 16:30:21
+Target URL: https://gcbverified.npontu.com/
+Total Requests: 99837
+Total Test Duration: 8388.97 seconds
+Requests per Second (Avg): 11.90
+Successful Requests: 99837 (100.0%)
+Failed Requests: 0 (0.0%)
+
+RESPONSE TIME STATISTICS (Overall)
+------------------------------------------------------------
+Minimum Response Time: 0.852s
+Maximum Response Time: 391.786s
+Average Response Time: 2.647s
+Median Response Time: 2.202s
+Std Deviation: 6.473s
+P50 (50th Percentile): 2.202s
+P90 (90th Percentile): 2.877s
+P95 (95th Percentile): 4.223s
+P99 (99th Percentile): 9.746s
+
+ENDPOINT PERFORMANCE BREAKDOWN
+------------------------------------------------------------
+
+/
+  Requests: 100000
+  Avg Response Time: 3.472s
+  Min/Max: 0.852s / 929.382s
+  Success Rate: 99.8%
+
+STATUS CODE DISTRIBUTION
+------------------------------------------------------------
+200: 99837 (100.0%)
+Timeout: 163 (0.2%)
+
+ERROR SUMMARY
+------------------------------------------------------------
+Total Errors: 163
+
+Showing first 20 of 163 errors:
+  - Request 49549 (/): Timeout after 30s
+  - Request 49547 (/): Timeout after 30s
+  - Request 75555 (/): Timeout after 30s
+  - Request 75540 (/): Timeout after 30s
+  - Request 75551 (/): Timeout after 30s
+  - Request 75582 (/): Timeout after 30s
+  - Request 75547 (/): Timeout after 30s
+  - Request 75578 (/): Timeout after 30s
+  - Request 75576 (/): Timeout after 30s
+  - Request 75575 (/): Timeout after 30s
+  - Request 75541 (/): Timeout after 30s
+  - Request 75570 (/): Timeout after 30s
+  - Request 75568 (/): Timeout after 30s
+  - Request 75569 (/): Timeout after 30s
+  - Request 75567 (/): Timeout after 30s
+  - Request 75565 (/): Timeout after 30s
+  - Request 75566 (/): Timeout after 30s
+  - Request 75561 (/): Timeout after 30s
+  - Request 75557 (/): Timeout after 30s
+  - Request 75562 (/): Timeout after 30s
+
+... and 143 more errors
+
+RECOMMENDATIONS FOR NATIONAL-SCALE DEPLOYMENT
+------------------------------------------------------------
+⚠ Average response time is 2.647s. Consider <500ms
+  - Optimize backend code and database
+  - Implement caching (Redis, CDN)
+⚠ P99 response time is 9.746s. Spikes detected
+  - Investigate slow endpoint patterns
+  - Add database connection pooling
+⚠ 163 timeouts detected
+  - Increase timeout thresholds or improve server performance
+
+============================================================
